@@ -111,7 +111,7 @@ const Navbar = () => {
           {/* Emergency Support in Mobile Menu */}
           <div className="mt-auto p-5 bg-blue-50 rounded-2xl">
             <p className="text-[10px] font-black text-blue-600 uppercase mb-1">Help Line</p>
-            <p className="text-sm font-black text-slate-900">+880 123-456789</p>
+            <p className="text-sm font-black text-slate-900">+880 1818 013960</p>
           </div>
         </div>
       </div>
